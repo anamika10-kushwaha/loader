@@ -1,0 +1,121 @@
+/* ul{
+    list-style-type:none;
+}
+a{
+    text-decoration:none;
+    color:red;
+}
+#navbar{
+    display:flex;
+    background-color: pink;
+    justify-content: space-evenly;
+}
+#inner{
+    height:200px;
+    width:200px;
+    background-color: green;
+}
+#outer{
+    height:400px;
+    width:400px;
+    background-color:black;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+} */
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:cadetblue;
+ }
+ h1{
+    font-size: 50px;
+    text-decoration:underline;
+    padding-bottom: 80px;
+ }
+ div{
+    height:200px;
+    width:200px;
+    /* background-color:#3726B6; */
+    border:20px solid whitesmoke;
+    border-top:20px solid #3F3E49;
+    border-radius:50%;
+    animation-name: loader;
+    animation-duration:3s;
+    animation-timing-function: ease-in;
+    animation-delay:0s;
+    animation-iteration-count: infinite;
+    /* transition-property: all; */
+    /* transition-duration:2s; */
+    /* transition-timing-function:steps(3); */
+    /* transform:rotateZ(45deg); */
+    /* position:absolute;
+    top:200px; 
+    left:200px;  */
+    /* animation-name:coloranimate;
+    animation-duration:3s;
+    animation-timing-function: ease-in;
+    animation-delay:1s;
+    animation-iteration-count:infinite;
+    animation-direction:alternate; */
+    /* animation:coloranimate 3s ease-in 1s 5 alternate; */
+ }
+ @keyframes loader{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+ }
+ /* @keyframes coloranimate{
+    0%{
+        left: 0px;
+        background-color: pink;
+    }
+    50%{background-color: blue;}
+    100%{
+        right: 5px;
+        background-color: darkred;
+    } */
+    /* from{background-color:pink;} */
+    /* to{background-color:darkred;} */
+ /* } */
+ div:hover{
+    /* background-color:green; */
+    /* font-size: 25px; */
+    /* color:white; */
+    /* transform:translate(200px,100px); */
+    /* transform:skew(90deg); */
+     /* transform:scalex(3); */
+     /* transform:rotate(45deg); */
+ }
+  /* @media(max-width:700px){
+    div{
+        background-color: chartreuse;
+    }
+ } 
+  @media(min-width:200px) and (max-width:300px){
+    div{
+        background-color: crimson;
+    }
+  } */
+   /* @media(max-width:300px){
+    div{
+        background-color:green;
+    }
+   }
+   @media(min-width:300px) and (max-width:400px){
+    div{
+        background-color: pink;
+    }
+   }
+    @media(min-width:400px) and (max-width:600px){
+    div{
+        background-color:red;
+    }
+   }
+    @media(min-width:600px){
+    div{
+        background-color:blue;
+    }
+   } */
